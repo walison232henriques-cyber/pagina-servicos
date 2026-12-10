@@ -3,32 +3,89 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Walison Henriques Silva - Currículo</title>
+  <title>Walison Henriques  - Serviços de Programação</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
     <img src="logo.webp" alt="Logotipo Walison Henriques Silva" class="logo">
-    <h1>Walison Henriques Silva</h1>
+    <h1>Walison Henriques </h1>
     <p>Estudante de Análise e Desenvolvimento de Sistemas - UNINTER</p>
     <p>Ponta Porã - MS | Atendimento remoto</p>
   </header>
 
   <main>
-    <section id="sobre">
-      <h2>Sobre mim</h2>
-      <p>Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER, com projetos práticos em Python, HTML, CSS e JavaScript publicados no GitHub. Busco estágio em ADS para 2027, remoto ou presencial em Ponta Porã-MS e região.</p>
+    <section>
+      <h2>Serviços de programação</h2>
+      <p>Crio sites simples e automações em Python para pequenos negócios. Orçamento gratuito, sem compromisso.</p>
     </section>
 
-    <section id="formacao">
-      <h2>Formação</h2>
-      <p><strong>Análise e Desenvolvimento de Sistemas</strong> - UNINTER</p>
-      <p>Início em setembro de 2025</p>
+    <section id="servicos">
+      <h2>Meus serviços</h2>
+
+      <article>
+        <h3>Site ou página de apresentação</h3>
+        <p>Página simples para divulgar um negócio ou serviço, com botão de WhatsApp.</p>
+      </article>
+
+      <article>
+        <h3>Catálogo online</h3>
+        <p>Página com produtos, fotos, preços e botão de compra, com busca e filtros.</p>
+      </article>
+
+      <article>
+        <h3>Automação em Python</h3>
+        <p>Scripts simples, como ler uma planilha (CSV) e gerar um relatório automático.</p>
+      </article>
+
+      <article>
+        <h3>Ajustes em site pronto</h3>
+        <p>Correções de texto, cores, links e pequenos ajustes em um site que já existe.</p>
+      </article>
     </section>
 
-    <section id="conhecimentos">
-  <h2>Conhecimentos</h2>
+    <section id="pedido">
+      <h2>Monte seu pedido</h2>
+      <p>Escolha o serviço e descreva o que você precisa. A mensagem vai pronta para o meu WhatsApp.</p>
+
+      <label>Serviço
+        <select id="servico">
+          <option value="Site ou página de apresentação">Site ou página de apresentação</option>
+          <option value="Catálogo online">Catálogo online</option>
+          <option value="Automação em Python">Automação em Python</option>
+          <option value="Ajustes em site pronto">Ajustes em site pronto</option>
+        </select>
+      </label>
+
+      <label>
+        <input type="checkbox" id="extra-busca" value="Busca e filtros">
+        Busca e filtros
+      </label>
+
+      <label>
+        <input type="checkbox" id="extra-whatsapp" value="Botão de WhatsApp" checked>
+        Botão de WhatsApp
+      </label>
+
+      <label>Descreva seu projeto
+        <textarea id="descricao" rows="4" placeholder="Ex.: Quero um catálogo com 10 produtos e botão de compra"></textarea>
+      </label>
+
+      <p id="previa">Serviço: Site ou página de apresentação</p>
+      <a id="botao-whatsapp" href="https://wa.me/5547996412218" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+    </section>
+
+    <section id="projetos">
+      <h2>Meus projetos</h2>
+      <ul>
+        <li><a href="https://github.com/walison232henriques-cyber/vida-marinha" target="_blank" rel="noopener">Vida Marinha</a></li>
+        <li><a href="https://walison232henriques-cyber.github.io/site-livros/" target="_blank" rel="noopener">Catálogo de Livros</a></li>
+        <li><a href="https://github.com/walison232henriques-cyber/exerc-cio-gelados" target="_blank" rel="noopener">Loja de Gelados (site)</a></li>
+        <li><a href="https://github.com/walison232henriques-cyber/loja-gelados-py" target="_blank" rel="noopener">Loja de Gelados (Python)</a></li>
+      </ul>
+    <section id="tecnologias">
+  <h2>Tecnologias</h2>
   <ul class="tecnologias">
     <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"> Python</li>
     <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"> HTML</li>
@@ -40,42 +97,13 @@
     <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"> Linux</li>
     <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS"> AWS</li>
   </ul>
+  <p>Estudando AWS.</p>
 </section>
-
-    <section id="projetos">
-      <h2>Projetos</h2>
-
-      <article>
-        <h3>Vida Marinha</h3>
-        <p>Site interativo sobre vida marinha e impactos humanos nos oceanos, com catálogo de 10 espécies, busca, filtros e animações em CSS.</p>
-        <p><a href="https://github.com/walison232henriques-cyber/vida-marinha" target="_blank" rel="noopener">Ver no GitHub</a></p>
-      </article>
-
-      <article>
-        <h3>Loja de Gelados (site)</h3>
-        <p>Site com cardápio, seleção de sabor e tamanho e cálculo automático do total do pedido.</p>
-        <p><a href="https://github.com/walison232henriques-cyber/exerc-cio-gelados" target="_blank" rel="noopener">Ver no GitHub</a></p>
-      </article>
-
-      <article>
-        <h3>Loja de Gelados (Python)</h3>
-        <p>Programa em Python para pedidos de uma loja de gelados, com validação e cálculo do total.</p>
-        <p><a href="https://github.com/walison232henriques-cyber/loja-gelados-py" target="_blank" rel="noopener">Ver no GitHub</a></p>
-      </article>
-
-      <article>
-        <h3>Catálogo de Livros</h3>
-        <p>Catálogo online com área do administrador, cadastro de livros e banco de dados Firebase.</p>
-        <p><a href="https://walison232henriques-cyber.github.io/site-livros/" target="_blank" rel="noopener">Ver o site no ar</a></p>
-      </article>
+    <section id="curriculo">
+      <h2>Meu currículo</h2>
+      <p>Quer conhecer minha formação, meus conhecimentos e meus projetos? Veja meu currículo completo no site:</p>
+      <p><a href="https://walison232henriques-cyber.github.io/curriculo-site/" target="_blank" rel="noopener">Ver meu currículo</a></p>
     </section>
-
-    <section id="servicos">
-      <h2>Serviços freelancer</h2>
-      <p>Site ou página de apresentação, catálogo online, automação em Python e ajustes em site pronto.</p>
-      <p><a href="https://walison232henriques-cyber.github.io/pagina-servicos/" target="_blank" rel="noopener">Ver página de serviços</a></p>
-    </section>
-
     <section id="contato">
       <h2>Contato</h2>
       <p>WhatsApp: (47) 99641-2218</p>
@@ -86,7 +114,7 @@
   </main>
 
   <footer>
-    <p>Desenvolvido por Walison Henriques Silva</p>
+    <p>Desenvolvido por Walison Henriques </p>
   </footer>
 
   <script src="script.js"></script>
