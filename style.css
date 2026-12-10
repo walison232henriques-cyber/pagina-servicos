@@ -6,21 +6,35 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #E6F7F5;
-  color: #0F2A3D;
+  background-color: #20242E;
+  color: #EDE6D6;
   line-height: 1.6;
 }
 
 header {
-  background-color: #0F2A3D;
-  color: white;
+  background-color: #252A36;
   text-align: center;
   padding: 40px 20px;
+  border-bottom: 4px solid #71808D;
+}
+
+.logo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 3px solid #71808D;
 }
 
 header h1 {
+  color: #EDE6D6;
   font-size: 32px;
   margin-bottom: 10px;
+}
+
+header p {
+  color: #B9C4CC;
 }
 
 main {
@@ -30,25 +44,27 @@ main {
 }
 
 section {
-  background-color: white;
+  background-color: #2E3D4A;
   border-radius: 12px;
   padding: 25px;
   margin-bottom: 25px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 h2 {
-  color: #1E4A5F;
+  color: #EDE6D6;
   margin-bottom: 15px;
+  border-bottom: 2px solid #71808D;
+  padding-bottom: 8px;
 }
 
 h3 {
-  color: #2F7A8C;
+  color: #EDE6D6;
   margin-bottom: 8px;
 }
 
 article {
-  border-left: 4px solid #4AA8B5;
+  border-left: 4px solid #71808D;
   padding-left: 15px;
   margin-bottom: 20px;
   transition: transform 0.3s, box-shadow 0.3s;
@@ -56,58 +72,28 @@ article {
 
 article:hover {
   transform: translateY(-4px);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
-}
-
-a {
-  color: #2F7A8C;
-  font-weight: bold;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
 }
 
 ul {
   padding-left: 20px;
 }
 
-label {
-  display: block;
-  margin-bottom: 15px;
+a {
+  color: #9FB6C3;
   font-weight: bold;
 }
 
-select, textarea {
-  width: 100%;
-  padding: 10px;
-  margin-top: 5px;
-  border: 2px solid #8ED0D6;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
-#botao-whatsapp {
-  display: inline-block;
-  background-color: #25D366;
-  color: white;
-  text-decoration: none;
-  padding: 14px 24px;
-  border-radius: 10px;
-  margin-top: 10px;
-  transition: transform 0.2s, background-color 0.2s;
-}
-
-#botao-whatsapp:hover {
-  background-color: #1DA851;
-  transform: scale(1.05);
-}
-
-#botao-whatsapp:active {
-  transform: scale(0.95);
+a:hover {
+  color: #EDE6D6;
 }
 
 footer {
-  background-color: #0F2A3D;
-  color: white;
+  background-color: #252A36;
+  color: #B9C4CC;
   text-align: center;
   padding: 20px;
+  border-top: 4px solid #71808D;
 }
 
 /* Animação ao rolar a página */
@@ -120,4 +106,62 @@ footer {
 .revelar.visivel {
   opacity: 1;
   transform: translateY(0);
+}
+.tecnologias {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tecnologias li {
+  background-color: #252A36;
+  border: 2px solid #71808D;
+  border-radius: 10px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.tecnologias li:hover {
+  transform: translateY(-4px);
+}
+
+.tecnologias img {
+  width: 32px;
+  height: 32px;
+}
+/* Botões com links - Projetos em diante */
+#projetos a,
+#servicos a,
+#contato a {
+  display: inline-block;
+  background-color: #EDE6D6;
+  color: #20242E;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 999px;
+  margin-top: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+#projetos a:hover,
+#servicos a:hover,
+#contato a:hover {
+  background-color: #FFFFFF;
+  color: #20242E;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4), 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#projetos a:active,
+#servicos a:active,
+#contato a:active {
+  transform: scale(0.96);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 }
