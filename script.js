@@ -13,7 +13,7 @@ const observador = new IntersectionObserver(function (entradas) {
       observador.unobserve(entrada.target);
     }
   });
-}, { threshold: 0.15 });
+}, { threshold: 0 });
 
 secoes.forEach(function (secao) {
   observador.observe(secao);
@@ -57,3 +57,60 @@ extraWhatsapp.addEventListener("change", atualizarPedido);
 descricao.addEventListener("input", atualizarPedido);
 
 atualizarPedido();
+
+// Botões "Quero este": já escolhem o serviço no formulário
+document.querySelectorAll("[data-servico]").forEach(function (botao) {
+  botao.addEventListener("click", function () {
+    servico.value = botao.dataset.servico;
+    atualizarPedido();
+  });
+});
+
+// Animação magnética adaptada da barra de navegação da farmácia:
+// o item perto do mouse cresce e os vizinhos acompanham, com mola.
+(function () {
+  if (!window.matchMedia("(pointer: fine)").matches) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var grupos = [
+    ".links a",
+    ".chamada .botao",
+    ".dores a",
+    "#servicos article",
+    ".quero",
+    "#projetos li a",
+    ".tecnologias li",
+    "#duvidas details"
+  ];
+
+  grupos.forEach(function (seletor) {
+    var itens = Array.prototype.slice.call(document.querySelectorAll(seletor));
+    itens.forEach(function (item) { item.classList.add("magnetico"); });
+
+    itens.forEach(function (item) {
+      item.addEventListener("pointermove", function (e) {
+        var r = item.getBoundingClientRect();
+        var dx = (e.clientX - (r.left + r.width / 2)) / r.width;
+        var dy = (e.clientY - (r.top + r.height / 2)) / r.height;
+        itens.forEach(function (outro) {
+          var ro = outro.getBoundingClientRect();
+          var dist = Math.hypot(e.clientX - (ro.left + ro.width / 2), e.clientY - (ro.top + ro.height / 2));
+          var forca = Math.max(0, 1 - dist / 260);
+          var escala = 1 + forca * 0.07;
+          outro.style.setProperty("--ms", escala.toFixed(3));
+          if (outro === item) {
+            outro.style.setProperty("--mx", (dx * 6).toFixed(1) + "px");
+            outro.style.setProperty("--my", (dy * 5 - 2).toFixed(1) + "px");
+          }
+        });
+      });
+      item.addEventListener("pointerleave", function () {
+        itens.forEach(function (outro) {
+          outro.style.setProperty("--ms", "1");
+          outro.style.setProperty("--mx", "0px");
+          outro.style.setProperty("--my", "0px");
+        });
+      });
+    });
+  });
+})();

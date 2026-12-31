@@ -4,22 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Walison Henriques — Sites e Sistemas para o seu Negócio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
   <meta name="description" content="Sites, catálogos online, lojas virtuais e sistemas de caixa e estoque sob medida para o seu comércio. Ponta Porã-MS, atendimento remoto.">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
-  <header>
-    <img src="logo.webp" alt="Logotipo Walison Henriques Silva" class="logo">
-    <h1>Walison Henriques</h1>
-    <p class="subtitulo">Sites e sistemas para o seu negócio</p>
-    <p>Ponta Porã - MS | Atendimento remoto</p>
+  <nav>
+    <a href="#topo" class="marca"><img src="logo.jpg" alt="" class="logo">Walison Henriques</a>
+    <div class="links"><a href="#servicos"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.2 2.7 21 7.5v9l-8.8 4.8L3.4 16.5v-9Z"/><path d="m3.4 7.5 8.8 4.8 8.8-4.8"/><path d="M12.2 12.3v9"/></svg>Serviços</a><a href="#projetos"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>Projetos</a><a href="#duvidas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>Dúvidas</a></div>
+    <a class="botao pequeno" href="https://wa.me/5547996412218?text=Ol%C3%A1%2C%20Walison!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z"/></svg>Pedir orçamento</a>
+  </nav>
+  <header id="topo">
+    <div class="chamada">
+      <h1>Seu comércio vendendo pela internet e organizado no caixa</h1>
+      <p>Sites, catálogos com pedido pelo WhatsApp e sistemas de caixa e estoque para pequenos negócios. Ponta Porã - MS e atendimento remoto.</p>
+      <a class="botao" href="https://wa.me/5547996412218?text=Ol%C3%A1%2C%20Walison!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z"/></svg>Pedir orçamento grátis</a>
+      <a class="botao contorno" href="#projetos"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>Ver projetos prontos</a>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>O que eu faço</h2>
-      <p>Crio sites, catálogos online e sistemas completos para pequenos negócios venderem e se organizarem melhor. Orçamento gratuito, sem compromisso.</p>
+    <section id="dores">
+      <h2>O que você quer resolver?</h2>
+      <div class="dores">
+        <a href="#pedido" data-servico="Catálogo online"><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg> “Perco tempo mandando foto e preço”</strong><span>Catálogo online</span></a>
+        <a href="#pedido" data-servico="Sistema de caixa e estoque"><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v3M12 10v8M17 6v12"/></svg> “Não sei quanto lucrei nem o que falta”</strong><span>Sistema de caixa e estoque</span></a>
+        <a href="#pedido" data-servico="Site ou página de apresentação"><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg> “Quem procura meu negócio não me acha”</strong><span>Página de apresentação</span></a>
+      </div>
     </section>
 
     <section id="servicos">
@@ -28,49 +40,66 @@
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Site ou página de apresentação</h3>
         <p>Página profissional para divulgar seu negócio ou serviço, com botão de WhatsApp e link para suas redes.</p>
+        <a class="quero" href="#pedido" data-servico="Site ou página de apresentação">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
 
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Catálogo online</h3>
         <p>Página com produtos, fotos, preços, busca e filtros, com botão de compra. Você mesmo cadastra e remove produtos pelo painel, sem mexer no código.</p>
+        <a class="quero" href="#pedido" data-servico="Catálogo online">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
 
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>Sistema de caixa e estoque</h3>
         <p>Caixa rápido com dinheiro, Pix e cartão, controle de estoque em tempo real, delivery organizado e relatórios de entradas, saídas e lucro. Funciona no computador e no celular, com a logo e as cores do seu comércio.</p>
+        <a class="quero" href="#pedido" data-servico="Sistema de caixa e estoque">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
 
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>Página de links</h3>
         <p>Uma página só com todos os links da sua marca — lojas, catálogos e redes — para colocar na bio do Instagram, com painel para você adicionar e ordenar os links.</p>
+        <a class="quero" href="#pedido" data-servico="Página de links">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
 
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>Aplicativo para celular</h3>
         <p>Transformo seu site ou sistema em aplicativo Android, com ícone na tela inicial do celular.</p>
+        <a class="quero" href="#pedido" data-servico="Aplicativo para celular">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
 
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 3-9.5 9.5L2 16l1.5-3.5L12 2Z"/><path d="m14 6 4 4"/></svg>Automação em Python</h3>
         <p>Scripts que fazem o trabalho repetitivo por você: ler planilhas, gerar relatórios automáticos e organizar dados.</p>
+        <a class="quero" href="#pedido" data-servico="Automação em Python">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
 
       <article>
         <h3><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg>Ajustes em site pronto</h3>
         <p>Correções de texto, cores, links, fotos e pequenos ajustes em um site que já existe.</p>
+        <a class="quero" href="#pedido" data-servico="Ajustes em site pronto">Quero este <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
       </article>
     </section>
 
+    <section id="como">
+      <h2><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.2 2.2M16.9 16.9l2.2 2.2M19.1 4.9l-2.2 2.2M7.1 16.9l-2.2 2.2"/></svg> Como funciona</h2>
+      <ol>
+        <li><strong>Você conta o que precisa</strong> pelo WhatsApp.</li>
+        <li><strong>Recebe o orçamento</strong> gratuito e sem compromisso.</li>
+        <li><strong>Eu construo</strong> e você acompanha e pede ajustes.</li>
+        <li><strong>Seu site ou sistema vai para o ar.</strong></li>
+      </ol>
+    </section>
+
     <section id="seguranca">
-      <h2>Sistemas seguros, dados protegidos</h2>
+      <h2><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg> Sistemas seguros, dados protegidos</h2>
       <p>Não basta o sistema funcionar: ele precisa proteger os dados do seu negócio e dos seus clientes. Tenho conhecimento em segurança da informação e LGPD, e aplico isso em cada sistema que construo:</p>
       <ul>
-        <li><strong>Login com senha protegida</strong> — senhas guardadas com criptografia, nunca em texto puro.</li>
-        <li><strong>Cada funcionário vê só o que pode</strong> — caixa acessa o caixa; financeiro e relatórios ficam só com o dono.</li>
-        <li><strong>Regras de acesso no banco de dados</strong> — a proteção não fica só na tela, fica onde os dados moram.</li>
-        <li><strong>Backup automático</strong> — cópia de segurança dos seus dados, para você não perder vendas nem cadastros.</li>
-        <li><strong>Site com cadeado (HTTPS)</strong> — conexão criptografada entre o cliente e o seu sistema.</li>
-        <li><strong>Dados de cliente tratados conforme a LGPD</strong> — nome, telefone e endereço usados só para o que o cliente pediu.</li>
+        <li><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Login com senha protegida</strong> — senhas guardadas com criptografia, nunca em texto puro.</li>
+        <li><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M18.5 15.4c1.6.7 2.7 2.2 3.1 4.6"/></svg> Cada funcionário vê só o que pode</strong> — caixa acessa o caixa; financeiro e relatórios ficam só com o dono.</li>
+        <li><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg> Regras de acesso no banco de dados</strong> — a proteção não fica só na tela, fica onde os dados moram.</li>
+        <li><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg> Backup automático</strong> — cópia de segurança dos seus dados, para você não perder vendas nem cadastros.</li>
+        <li><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg> Site com cadeado (HTTPS)</strong> — conexão criptografada entre o cliente e o seu sistema.</li>
+        <li><strong><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg> Dados de cliente tratados conforme a LGPD</strong> — nome, telefone e endereço usados só para o que o cliente pediu.</li>
       </ul>
       <p>Seu comércio vende organizado, sem expor os dados de ninguém.</p>
     </section>
@@ -106,7 +135,7 @@
       </label>
 
       <p id="previa">Serviço: Site ou página de apresentação</p>
-      <a id="botao-whatsapp" href="https://wa.me/5547996412218" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+      <a id="botao-whatsapp" href="https://wa.me/5547996412218" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z"/></svg> Enviar pedido no WhatsApp</a>
     </section>
 
     <section id="projetos">
@@ -122,6 +151,14 @@
         <li><a href="https://ozzybaby.walisonhenriques.com.br/" target="_blank" rel="noopener">Ozzy Baby</a></li>
         <li><a href="https://walison232henriques-cyber.github.io/vida-marinha/" target="_blank" rel="noopener">Vida Marinha</a></li>
       </ul>
+    </section>
+
+    <section id="duvidas">
+      <h2>Dúvidas comuns</h2>
+      <details><summary>Quanto custa?</summary><p>Depende do que o seu negócio precisa. O orçamento é gratuito e sem compromisso.</p></details>
+      <details><summary>Preciso saber programar para atualizar os produtos?</summary><p>Não. No catálogo, você cadastra e remove produtos pelo painel.</p></details>
+      <details><summary>Funciona no celular?</summary><p>O sistema de caixa funciona no computador e no celular, e também posso transformá-lo em aplicativo Android.</p></details>
+      <details><summary>Atende fora de Ponta Porã?</summary><p>Sim, com atendimento remoto.</p></details>
     </section>
 
     <section id="tecnologias">
@@ -151,18 +188,20 @@
 
     <section id="contato">
       <h2>Contato</h2>
-      <p>WhatsApp: (47) 99641-2218</p>
-      <p>E-mail: Walison2.3.2henriques@gmail.com</p>
-      <p>Instagram: <a href="https://www.instagram.com/wall_e.dev/" target="_blank" rel="noopener">@wall_e.dev</a></p>
+      <p><a class="botao" href="https://wa.me/5547996412218?text=Ol%C3%A1%2C%20Walison!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z"/></svg> Chamar no WhatsApp (47) 99641-2218</a></p>
+      <p><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> E-mail: Walison2.3.2henriques@gmail.com</p>
+      <p><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg> Instagram: <a href="https://www.instagram.com/wall_e.dev/" target="_blank" rel="noopener">@wall_e.dev</a></p>
       <p><a href="https://github.com/walison232henriques-cyber" target="_blank" rel="noopener">GitHub</a></p>
       <p><a href="https://www.linkedin.com/in/walison-henriques-960a1a44a" target="_blank" rel="noopener">LinkedIn</a></p>
     </section>
   </main>
 
+  <a class="flutuante" href="https://wa.me/5547996412218?text=Ol%C3%A1%2C%20Walison!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5Z"/></svg> WhatsApp</a>
+
   <footer>
     <p>Desenvolvido por Walison Henriques</p>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
